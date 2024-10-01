@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83ad6ffc852463a4aa0bc5a186153cfe, type: 3}
+  m_Name: Tw-Human Gold thief
+  m_EditorClassIdentifier: 
+  id: 41
+  Alliance: 0
+  CardType: 0
+  Name: Gold thief
+  Description: 'On Attack: Gain 10 gold'
+  Sprite: {fileID: -9001863133744554247, guid: fb925aaf6ca596242ac865abb3e553a9, type: 3}
+  Color: {r: 1, g: 0.8171741, b: 0, a: 1}
+  Tags: 
+  Cost: 0
+  Faction: 0
+  AnimatorController: {fileID: 9100000, guid: 5b71429f028824d458c3f647805a2f0c, type: 2}
+  Life: 100
+  Armor: 0
+  AttackPower: 50
+  AttackSpeed: 1
+  Reach: 1
+  ProjectileType: 0
+  Level: 1
+  MoveSpeed: 0
+  Race: 0
+  StatusConfig: []
+  SkillConfigs: []

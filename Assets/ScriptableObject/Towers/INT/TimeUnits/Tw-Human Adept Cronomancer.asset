@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83ad6ffc852463a4aa0bc5a186153cfe, type: 3}
+  m_Name: Tw-Human Adept Cronomancer
+  m_EditorClassIdentifier: 
+  id: 22
+  Alliance: 0
+  CardType: 0
+  Name: Adept Cronomancer
+  Description: Attack:Explosion
+  Sprite: {fileID: 2143524467847248621, guid: 3019a12682ed33b40b9d49c60d51755e, type: 3}
+  Color: {r: 1, g: 0.394251, b: 0, a: 1}
+  Tags: 01000000
+  Cost: 5
+  Faction: 1
+  AnimatorController: {fileID: 9100000, guid: 5407a014a89933a438bcb5ec2f8410ea, type: 2}
+  Life: 300
+  Armor: 0
+  AttackPower: 35
+  AttackSpeed: 0.5
+  Reach: 3
+  ProjectileType: 1
+  Level: 0
+  MoveSpeed: 0
+  Race: 0
+  StatusConfig: []
+  SkillConfigs: []

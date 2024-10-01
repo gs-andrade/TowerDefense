@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83ad6ffc852463a4aa0bc5a186153cfe, type: 3}
+  m_Name: Ene-Human Basic
+  m_EditorClassIdentifier: 
+  id: 8
+  Alliance: 1
+  CardType: 0
+  Name: Basic
+  Description: 
+  Sprite: {fileID: -626234592118089115, guid: c406153fcdfd26c4eb58a69b806614f4, type: 3}
+  Color: {r: 1, g: 0, b: 0, a: 1}
+  Tags: 
+  Cost: 10
+  Faction: 0
+  AnimatorController: {fileID: 9100000, guid: 8dcf5285cd8afef4cbdd5bfe2c549960, type: 2}
+  Life: 180
+  Armor: 0
+  AttackPower: 40
+  AttackSpeed: 1
+  Reach: 1
+  ProjectileType: 0
+  Level: 0
+  MoveSpeed: 1.75
+  Race: 0
+  StatusConfig: []
+  SkillConfigs: []

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83ad6ffc852463a4aa0bc5a186153cfe, type: 3}
+  m_Name: Tw-Human Alchemist - Corrosive
+  m_EditorClassIdentifier: 
+  id: 25
+  Alliance: 0
+  CardType: 0
+  Name: Alchemist - Corrosive
+  Description: 'Attack: Corrosive'
+  Sprite: {fileID: -7478087988085321335, guid: 2722b7561c02ca64c8a10ccaf6e20a11, type: 3}
+  Color: {r: 0, g: 0.02341938, b: 1, a: 1}
+  Tags: 01000000
+  Cost: 3
+  Faction: 1
+  AnimatorController: {fileID: 9100000, guid: 3aa00f33097b20e448d603040754302a, type: 2}
+  Life: 200
+  Armor: 0
+  AttackPower: 5
+  AttackSpeed: 0.5
+  Reach: 3
+  ProjectileType: 0
+  Level: 0
+  MoveSpeed: 0
+  Race: 0
+  StatusConfig: []
+  SkillConfigs: []

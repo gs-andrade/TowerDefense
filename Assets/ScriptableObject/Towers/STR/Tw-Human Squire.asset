@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83ad6ffc852463a4aa0bc5a186153cfe, type: 3}
+  m_Name: Tw-Human Squire
+  m_EditorClassIdentifier: 
+  id: 2
+  Alliance: 0
+  CardType: 0
+  Name: Squire
+  Description: Play:Taunt
+  Sprite: {fileID: 21300000, guid: 789519c4daceeee49a23dddff82332c0, type: 3}
+  Color: {r: 1, g: 0, b: 0, a: 1}
+  Tags: 
+  Cost: 3
+  Faction: 0
+  AnimatorController: {fileID: 9100000, guid: 72265a2f61647a845ae72d3e44e04be0, type: 2}
+  Life: 250
+  Armor: 5
+  AttackPower: 25
+  AttackSpeed: 0.5
+  Reach: 2
+  ProjectileType: 0
+  Level: 0
+  MoveSpeed: 0
+  Race: 0
+  StatusConfig: []
+  SkillConfigs: []

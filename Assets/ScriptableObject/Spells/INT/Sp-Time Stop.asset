@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c6ff4eaad10638641a522cb0b3658a2c, type: 3}
+  m_Name: Sp-Time Stop
+  m_EditorClassIdentifier: 
+  id: 21
+  Alliance: 0
+  CardType: 1
+  Name: Time Stop
+  Description: Stun Enemies in Square
+  Sprite: {fileID: -8779512299818043518, guid: 841019a64d618e24487bd71dd0553356, type: 3}
+  Color: {r: 0, g: 0.017773151, b: 1, a: 1}
+  Tags: 
+  Cost: 0
+  Faction: 1
+  SpellTargetSelection: 0
+  SpellAllianceEffect: 0
+  DamageSettings:
+    Damage: 0
+    DamageType: 0
+    Status:
+    - StatusType: 2
+      Count: 0
+      Duration: 0

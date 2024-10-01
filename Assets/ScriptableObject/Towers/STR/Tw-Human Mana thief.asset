@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83ad6ffc852463a4aa0bc5a186153cfe, type: 3}
+  m_Name: Tw-Human Mana thief
+  m_EditorClassIdentifier: 
+  id: 40
+  Alliance: 0
+  CardType: 0
+  Name: Mana thief
+  Description: 'OnKill: Gain 1 mana'
+  Sprite: {fileID: -9001863133744554247, guid: fb925aaf6ca596242ac865abb3e553a9, type: 3}
+  Color: {r: 0.07725954, g: 0, b: 1, a: 1}
+  Tags: 
+  Cost: 3
+  Faction: 0
+  AnimatorController: {fileID: 0}
+  Life: 100
+  Armor: 0
+  AttackPower: 50
+  AttackSpeed: 1
+  Reach: 1
+  ProjectileType: 0
+  Level: 1
+  MoveSpeed: 0
+  Race: 0
+  StatusConfig: []
+  SkillConfigs:
+  - SkillTrigger: 6
+    SkillType: 3
+    AllianceEffect: 0

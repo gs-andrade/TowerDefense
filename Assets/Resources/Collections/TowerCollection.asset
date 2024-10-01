@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d838e93d54801d143b458e8483d909ff, type: 3}
+  m_Name: TowerCollection
+  m_EditorClassIdentifier: 
+  DataList:
+  - {fileID: 11400000, guid: 7d6104518017c304ab2100a16dd95be9, type: 2}
+  - {fileID: 11400000, guid: 501009cb3dcd7ba4e963295e5a75d7d3, type: 2}
+  - {fileID: 11400000, guid: 70edf75a9e039c144a6b3d58a2acc948, type: 2}
+  - {fileID: 11400000, guid: 73e87817df918e3478c07dff935c0ebd, type: 2}
+  - {fileID: 11400000, guid: a353c133dca4e734d8bf8a22217ce5b4, type: 2}
+  - {fileID: 11400000, guid: 16f9882be1b2ed34d94d6728c4f1e120, type: 2}
+  - {fileID: 11400000, guid: 67cf05c7568ec5d4e9ae80fa07c7f7ce, type: 2}
+  - {fileID: 11400000, guid: 87c60c4bcd4b03f4b9606260d72467f2, type: 2}
+  - {fileID: 11400000, guid: a7d46251cd8bd4948930ee10925a0711, type: 2}
+  - {fileID: 11400000, guid: 790b84139ef024f438c1c31be81472eb, type: 2}
+  - {fileID: 11400000, guid: c9a7c88efdc835b439f17af7ea19d674, type: 2}
+  - {fileID: 11400000, guid: 7b5b52c0d1ecda046945c3fde971505b, type: 2}
+  - {fileID: 11400000, guid: 9bab35cfa5d2ba54bb131b3af9574492, type: 2}
+  - {fileID: 11400000, guid: fc7d67f590984c34e93c58a782555261, type: 2}
+  - {fileID: 11400000, guid: acfeaec1dd3a39747b47f31264a3c2ad, type: 2}
+  - {fileID: 11400000, guid: 8ca477bcc4904bd44a13a50eb5f4fdb1, type: 2}
+  - {fileID: 11400000, guid: 4dea31a5491f32745a69899d5fd4be4e, type: 2}
+  - {fileID: 11400000, guid: 4ce8034d691e1fc4baf596324fd51597, type: 2}
+  - {fileID: 11400000, guid: 1e6f607a543ddb04eaa03d8b635da6c4, type: 2}
+  - {fileID: 11400000, guid: df8a76e81d7f1384cba01f9cb3d21b98, type: 2}
+  - {fileID: 11400000, guid: 1fdf6617ac7320045af092fdd036614d, type: 2}
